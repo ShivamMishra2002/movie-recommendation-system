@@ -217,7 +217,7 @@ def get_local_idx_by_title(title: str) -> int:
         raise HTTPException(status_code=500, detail="TF-IDF index map not initialized")
     key = _norm_title(title)
     if key in TITLE_TO_IDX:
-        return int(TITLE_TO_IDX[key])
+        return int(TITLE_TO_IDX[key]) 
     raise HTTPException(
         status_code=404, detail=f"Title not found in local dataset: '{title}'"
     )
